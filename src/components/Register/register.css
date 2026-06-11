@@ -1,0 +1,26 @@
+.card{
+    background-color:#fae7de;
+    padding: 200px;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.main{
+     background-image:url("https://images.unsplash.com/photo-1634595947394-87012e7b12ba?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") ; 
+    background-size: cover;
+    background-position: center;
+ min-height: 100vh;
+    background-repeat: no-repeat;
+    padding-top: 10px;
+    padding:auto; 
+    
+}
+
+input{
+    height: 35px;
+}
+
+
+
+
